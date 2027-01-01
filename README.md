@@ -1,20 +1,33 @@
+# Olá, eu sou Khaled Dib 👋
 
-### Olá me chamo Khaled Dib 👋
+**Suporte Técnico e Operações | Transição para Product Owner (PO)**
+Estudante de Análise e Desenvolvimento de Sistemas • Lorena/SP • Inglês intermediário (B1)
 
-[![instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/khaled_dib1/)
-[![linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/khaled-dib-276823206")
+Minha trajetória junta três coisas que raramente aparecem juntas em quem está começando em produto: **anos ouvindo cliente real, leitura de indicadores para priorizar problema e liderança de treinamentos**. Trabalhei na Amazon com suporte técnico, operações de alta complexidade, investigação de incidentes e fraudes, recuperação de contas, gestão de tickets, análise de causa raiz, auditoria de qualidade, coaching e treinamento de equipes.
 
-![Khaled GitHub stats](https://github-readme-stats.vercel.app/api?username=Led3156&show_icons=true&theme=tokyonight)
+Hoje estudo ADS e direciono essa experiência para **produto**: entender a jornada do usuário, transformar dor recorrente em requisito claro, prototipar, priorizar backlog e acompanhar métricas.
 
-## Tecnologias que uso no dia a dia 
+## O que eu trago para produto
+- **Voz do cliente:** suporte por telefone, chat e e-mail para produtos como Kindle, Alexa, Echo e Prime
+- **Priorização com dados:** análise de indicadores, auditoria de qualidade e causa raiz para decidir o que atacar primeiro
+- **Comunicação e liderança:** coaching, treinamento de equipes e tradução de problema técnico para linguagem simples
+- **Base técnica:** front-end, JavaScript, prototipagem, jornada do usuário, IA aplicada e modelagem de banco de dados
 
-<div style="dysplay: inline_block"><br/>
-<img align="center" alt="html5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white "/>
-<img align="center" alt="Java Script" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E "/>
-<img align="center" alt="css" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white "/>
-</div><br/>
+## Formação e estudos
+Análise e Desenvolvimento de Sistemas — Cruzeiro do Sul (previsão: final de 2027 a começo de 2028)
 
- Apaixonado por tecnologia, entrei no ramo da programção agora e atualmente estudo a linguagem JS
- 
- ![Snake animation](https://github.com/led3156/led3156/blob/output/github-contribution-grid-snake.svg)
-  
+Disciplinas já cursadas: Interface e Jornada do Usuário • Engenharia de Prompt e Aplicações em IA • Prototipagem de Sistemas Computacionais • Programação de Computadores • Design Profissional • Desenvolvimento Front-End para Web • Algoritmos e Pensamento Computacional • Modelagem de Banco de Dados
+
+Em estudo: Scrum, Kanban, user stories, priorização de backlog e discovery de produto.
+
+## Tecnologias
+HTML • CSS • SCSS • JavaScript • Git • GitHub • Vercel
+
+## Projetos
+- **Portfólio pessoal** — página de apresentação e links, publicada na Vercel
+- **Central de links** — projeto front-end em HTML/CSS
+- **Páginas web e clones de interface** — estudos de layout, responsividade e SCSS
+
+## Vamos conversar
+- Portfólio: https://khaled-ten.vercel.app
+- LinkedIn: https://www.linkedin.com/in/khaled-dib-276823206
