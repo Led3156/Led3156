@@ -1,7 +1,7 @@
 # Olá, eu sou Khaled Dib 👋
 
 **Suporte Técnico e Operações | Transição para Product Owner (PO)**
-Estudante de Análise e Desenvolvimento de Sistemas • Lorena/SP • Inglês intermediário (B1)
+Estudante de Análise e Desenvolvimento de Sistemas • Inglês intermediário (B1)
 
 Minha trajetória junta três coisas que raramente aparecem juntas em quem está começando em produto: **anos ouvindo cliente real, leitura de indicadores para priorizar problema e liderança de treinamentos**. Trabalhei na Amazon com suporte técnico, operações de alta complexidade, investigação de incidentes e fraudes, recuperação de contas, gestão de tickets, análise de causa raiz, auditoria de qualidade, coaching e treinamento de equipes.
 
